@@ -1,4 +1,4 @@
-# CSS-Animations
+# _Just some research n study_
 
 ### [Dots-Opacity](https://github.com/itsryantan/CSS-Animations/tree/master/Dots-Opacity)
 * Effect
