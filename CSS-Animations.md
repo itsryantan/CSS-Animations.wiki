@@ -63,6 +63,7 @@
 * Principle
 
     Obviously, it's a hard one. I tried to use `animation` as usual but somehow found that they kept zooming from the corner rather than the center. So I tried to use `scale`, yeah it zoomed as I wish but the border zoomed at the same time. 
+
     Finally! (Thank god I did it.) I thought maybe I can use `radial-gradient` to simulate the border like:
   <pre><code>background: radial-gradient(circle, #fff 69%, #333 69%);
   </code></pre>
