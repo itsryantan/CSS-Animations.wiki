@@ -109,7 +109,7 @@
 
     about how to set the position, you can get your answer in the code here⬇️.
 
-  <pre><code>@-webkit-keyframes move {
+<pre><code>@-webkit-keyframes move {
     0% {
         transform: translate(40px,-20px);
         animation-timing-function: ease;
