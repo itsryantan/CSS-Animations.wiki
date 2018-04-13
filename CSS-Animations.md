@@ -92,3 +92,42 @@
   }</code></pre>
 
 ----------
+
+### [Dots-Move-Regular](https://github.com/itsryantan/CSS-Animations/tree/master/Circle-Wave)
+* Effect
+
+![Dots-Move-Regular](https://upload-images.jianshu.io/upload_images/5830070-42e15e77b174403c.gif?imageMogr2/auto-orient/strip)
+* Principle
+
+    Using position property to control the path of dots moving like a rectangle.
+
+    Locate the positions of dots in axes and adjust the angle at first. Then input the position data in the `transform: translate(X,Y)`. And it should contain 5 `keyframes` which was divided into 5 equal parts from 0% to 100% like 0%/25%/50%/75%/100%. The 0% and 100% should be totally same so the dots can always back to the beginning after they finished a round.
+
+    You might find the size of the path would be reduced. It's because 4 dots were moving at the same time, they actually formed a smaller rectangle when they were moving to the middle of the single path. You can find out why in this picture⬇️.
+
+![Dots-Move-Regular](https://upload-images.jianshu.io/upload_images/5830070-793cf9570cfe9ffb.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+    about how to set the position, you can get your answer in the code here⬇️.
+  <pre><code>@-webkit-keyframes move {
+    0% {
+        transform: translate(40px,-20px);
+        animation-timing-function: ease;
+    }
+    25% {
+        transform: translate(-20px,-40px);
+        animation-timing-function: ease;
+    }
+    50% {
+        transform: translate(-40px,20px);
+        animation-timing-function: ease;
+    }
+    75% {
+        transform: translate(20px,40px);
+        animation-timing-function: ease;
+    }
+    100% {
+        transform: translate(40px,-20px);
+        animation-timing-function: ease;
+    }
+  }
+  </code></pre>
