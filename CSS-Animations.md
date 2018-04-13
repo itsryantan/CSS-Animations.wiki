@@ -93,7 +93,7 @@
 
 ----------
 
-### [Dots-Move-Regular](https://github.com/itsryantan/CSS-Animations/tree/master/Circle-Wave)
+### [Dots-Move-Regular](https://github.com/itsryantan/CSS-Animations/tree/master/Dots-Moving-Regular)
 * Effect
 
 ![Dots-Move-Regular](https://upload-images.jianshu.io/upload_images/5830070-42e15e77b174403c.gif?imageMogr2/auto-orient/strip)
@@ -135,7 +135,7 @@
 
 ----------
 
-### [Dots-Move-Perspective](https://github.com/itsryantan/CSS-Animations/tree/master/Circle-Wave)
+### [Dots-Move-Perspective](https://github.com/itsryantan/CSS-Animations/tree/master/Dots-Moving-Perspective)
 * Effect
 
 ![Dots-Move-Perspective](https://upload-images.jianshu.io/upload_images/5830070-619a74b794c32096.gif?imageMogr2/auto-orient/strip)
