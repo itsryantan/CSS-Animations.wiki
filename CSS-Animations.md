@@ -105,7 +105,7 @@
 
     You might find the size of the path would be reduced. It's because 4 dots were moving at the same time, they actually formed a smaller rectangle when they were moving to the middle of the single path. You can find out why in this picture⬇️.
 
-    ![Dots-Move-Regular](https://upload-images.jianshu.io/upload_images/5830070-793cf9570cfe9ffb.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+    ![Axes of Regular](https://upload-images.jianshu.io/upload_images/5830070-793cf9570cfe9ffb.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
     About how to set the position, you can get your answer in the code here⬇️.
  
@@ -128,6 +128,65 @@
     }
     100% {
         transform: translate(40px,-20px);
+        animation-timing-function: ease;
+    }
+  }
+  </code></pre>
+
+----------
+
+### [Dots-Move-Perspective](https://github.com/itsryantan/CSS-Animations/tree/master/Circle-Wave)
+* Effect
+
+![Dots-Move-Perspective](https://upload-images.jianshu.io/upload_images/5830070-619a74b794c32096.gif?imageMogr2/auto-orient/strip)
+* Principle
+
+    Adjust the size of the dots while changing the position property.
+
+    It won't work if you add another animation code to the existing code, it will only cover your original code and to perform by sorting. So we need to add `width` and `height` properties to `transform` of the existing code. 
+
+    Sort the size from the smallest to the biggest and add to 25% at first. Why? Because our animation is starting from 0% and the smallest dot is located at the position of 25% if we are going to draw a perspective path. 
+
+    Also, we need to change the position at the same time. Just repeat 
+    > Locate the positions of dots in axes and adjust the angle at first. Then input the position data in the `transform: translate(X,Y)`.
+
+    So the final effect should be like this⬇️.
+
+    ![Axes of Perspective](https://upload-images.jianshu.io/upload_images/5830070-4b3dd9910ad3948d.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+    To set the `width`,`height` and `border-radius`(to ensure your dots will be a circular all the time) properties, just follow the `transform` of every `keyframes`⬇️.
+ 
+  <pre><code>@-webkit-keyframes move {
+    0% {
+        transform: translate(35px,-30px);
+        width: 20px;
+        height: 20px;
+        border-radius: 15px;
+    }
+    25% {
+        transform: translate(-20px,-20px);
+        width: 15px;
+        height: 15px;
+        border-radius: 15px;
+    }
+    50% {
+        transform: translate(-35px,20px);
+        width: 20px;
+        height: 20px;
+        border-radius: 15px;
+    }
+    75% {
+        transform: translate(40px,40px);
+        width: 25px;
+        height: 25px;
+        border-radius: 15px;
+        animation-timing-function: ease;
+    }
+    100% {
+        transform: translate(35px,-30px);
+        width: 20px;
+        height: 20px;
+        border-radius: 15px;
         animation-timing-function: ease;
     }
   }
