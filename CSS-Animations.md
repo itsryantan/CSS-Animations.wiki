@@ -105,11 +105,11 @@
 
     You might find the size of the path would be reduced. It's because 4 dots were moving at the same time, they actually formed a smaller rectangle when they were moving to the middle of the single path. You can find out why in this picture⬇️.
 
-![Dots-Move-Regular](https://upload-images.jianshu.io/upload_images/5830070-793cf9570cfe9ffb.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+    ![Dots-Move-Regular](https://upload-images.jianshu.io/upload_images/5830070-793cf9570cfe9ffb.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-    about how to set the position, you can get your answer in the code here⬇️.
-
-<pre><code>@-webkit-keyframes move {
+    About how to set the position, you can get your answer in the code here⬇️.
+ 
+  <pre><code>@-webkit-keyframes move {
     0% {
         transform: translate(40px,-20px);
         animation-timing-function: ease;
@@ -132,3 +132,5 @@
     }
   }
   </code></pre>
+
+----------
